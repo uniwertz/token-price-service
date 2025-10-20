@@ -169,7 +169,7 @@ jobs:
         echo "Updated image to ${REPO_IMAGE}:${VERSION} in $FILE"
 
     - name: Create Pull Request
-      uses: peter-evans/create-pull-request@v6
+      uses: peter-evans/create-pull-request@v7
       with:
         token: ${{ secrets.GITHUB_TOKEN }}
         commit-message: "chore: deploy ${{ github.ref_name }} to production"
