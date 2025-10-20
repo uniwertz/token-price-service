@@ -50,7 +50,7 @@
     "reflect-metadata": "^0.1.13",
     "retry": "^0.13.1",
     "rxjs": "^7.8.1",
-    "typeorm": "^0.3.16",
+    "typeorm": "^0.3.27",
     "zod": "^3.25.13"
   },
   "devDependencies": {
