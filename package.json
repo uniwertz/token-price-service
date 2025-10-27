@@ -46,7 +46,7 @@
     "class-validator": "^0.14.2",
     "kafkajs": "^2.2.4",
     "pg": "^8.11.0",
-    "prisma": "^6.17.0",
+    "prisma": "^6.18.0",
     "reflect-metadata": "^0.1.13",
     "retry": "^0.13.1",
     "rxjs": "^7.8.1",
